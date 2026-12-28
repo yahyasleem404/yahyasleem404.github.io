@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4efe5">
+<meta name="description" content="A little anatomy atlas, made with love.">
+<title>Equine Anatomy — Field Notes</title>
+<style>
+:root{color-scheme:light;--paper:#f4efe5;--paper2:#ebe3d5;--ink:#292b25;--muted:#77766c;--line:#d8cfbf;--green:#52684e;--green2:#354a35;--serif:Georgia,'Times New Roman',serif;--sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E");z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+header{border-bottom:1px solid var(--line)}.nav{height:66px;display:flex;align-items:center;justify-content:space-between}.brand{font:600 12px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--green2)}.back{font-size:12px;color:var(--muted)}
+.hero{padding:74px 0 56px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;border-bottom:1px solid var(--line)}
+.kicker{font:11px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.16em;color:var(--green)}
+h1{font:400 clamp(42px,7vw,76px)/1.02 var(--serif);letter-spacing:-.045em;margin:16px 0}.hero p{max-width:540px;color:var(--muted);margin:0;font-size:15px}
+.stamp{border:1px solid var(--line);border-radius:50%;width:104px;height:104px;display:grid;place-items:center;text-align:center;color:var(--green);font:10px ui-monospace,monospace;line-height:1.5;transform:rotate(8deg)}
+.layout{display:grid;grid-template-columns:210px 1fr;gap:48px;padding:48px 0 90px}
+aside{position:sticky;top:24px;align-self:start}.aside-title{font:11px ui-monospace,monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;margin-bottom:14px}
+.toc{display:grid;gap:4px}.toc a{font-size:13px;padding:8px 10px;border-left:2px solid transparent;color:var(--muted)}.toc a:hover{color:var(--green2);border-color:var(--green)}
+.aside-note{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font:12px/1.7 var(--serif);font-style:italic;color:var(--muted)}
+.plate{margin:0 0 52px;scroll-margin-top:25px}.plate-head{display:flex;align-items:baseline;gap:14px;margin-bottom:16px}.num{font:11px ui-monospace,monospace;color:var(--green)}h2{font:400 clamp(25px,3vw,34px) var(--serif);margin:0}.tag{margin-left:auto;color:var(--muted);font:10px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em}
+figure{margin:0;background:#fffdf8;border:1px solid var(--line);padding:12px;box-shadow:0 8px 28px #4b3e2510}
+figure button{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in}figure img{display:block;width:100%;height:auto;max-height:760px;object-fit:contain;filter:grayscale(1);transition:filter .25s}figure button:hover img{filter:grayscale(.75)}
+figcaption{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #e9e3d8;margin-top:10px;padding:10px 2px 0;color:var(--muted);font:11px ui-monospace,monospace}
+.endnote{border-top:1px solid var(--line);padding:26px 0 0;color:var(--muted);font:italic 18px var(--serif);text-align:center}
+footer{border-top:1px solid var(--line);padding:20px 0 28px;color:var(--muted);font:10px ui-monospace,monospace;display:flex;justify-content:space-between}
+dialog{border:0;padding:0;background:#171915;max-width:min(96vw,1500px);max-height:94vh;box-shadow:0 20px 80px #0008}dialog::backdrop{background:#161811dd}dialog img{display:block;max-width:94vw;max-height:88vh;object-fit:contain}dialog button{position:absolute;right:10px;top:10px;border:1px solid #ffffff66;background:#171915dd;color:white;padding:8px 12px;cursor:pointer;font:12px ui-monospace,monospace}
+@media(max-width:720px){.wrap{width:calc(100% - 28px)}.hero{padding:56px 0 38px;grid-template-columns:1fr}.stamp{display:none}.layout{grid-template-columns:1fr;gap:30px;padding-top:28px}.toc{display:flex;overflow:auto;white-space:nowrap;padding-bottom:4px}.toc a{border-left:0;border-bottom:2px solid transparent}.toc a:hover{border-color:var(--green)}.aside-note{display:none}aside{position:static}.plate{margin-bottom:38px}.tag{display:none}footer{gap:12px;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="../">Y / field notes</a><a class="back" href="../">← Back to Yahya's observatory</a></div></header>
+<main class="wrap">
+<section class="hero"><div><div class="kicker">Study collection · Equine anatomy</div><h1>A closer look<br><i>at the horse.</i></h1><p>A little collection of anatomical plates for careful looking and curious minds. Made especially for someone who sees the wonder in every living thing.</p></div><div class="stamp">FIELD<br>ATLAS<br>NO. 001<br>✳</div></section>
+<div class="layout">
+<aside><div class="aside-title">In this collection</div><nav class="toc" aria-label="Anatomy plates"><a href="#larynx">01 · Larynx</a><a href="#nasal-long">02 · Nasal cavity, L.S.</a><a href="#nasal-cross">03 · Nasal cavity, C.S.</a><a href="#nostril">04 · Nostril</a></nav><p class="aside-note">“The details are not the details. They make the design.”</p></aside>
+<div>
+<article class="plate" id="larynx"><div class="plate-head"><span class="num">01 /</span><h2>Laryngeal cartilages</h2><span class="tag">Horse · Larynx</span></div><figure><button type="button" data-full="images/plate1.jpg" aria-label="Enlarge laryngeal cartilages plate"><img src="images/plate1.jpg" alt="Labeled anatomical plate of the laryngeal cartilages of a horse" loading="lazy"></button><figcaption><span>Fig. 01 — Laryngeal cartilages of horse</span><span>Tap image to enlarge ↗</span></figcaption></figure></article>
+<article class="plate" id="nasal-long"><div class="plate-head"><span class="num">02 /</span><h2>Nasal cavity · longitudinal section</h2><span class="tag">Horse · L.S.</span></div><figure><button type="button" data-full="images/plate2.jpg" aria-label="Enlarge longitudinal nasal cavity plate"><img src="images/plate2.jpg" alt="Labeled longitudinal section of the horse nasal cavity" loading="lazy"></button><figcaption><span>Fig. 02 — L.S. nasal cavity</span><span>Tap image to enlarge ↗</span></figcaption></figure></article>
+<article class="plate" id="nasal-cross"><div class="plate-head"><span class="num">03 /</span><h2>Nasal cavity · cross section</h2><span class="tag">Horse · C.S.</span></div><figure><button type="button" data-full="images/plate3.jpg" aria-label="Enlarge cross section nasal cavity plate"><img src="images/plate3.jpg" alt="Labeled cross section of the horse nasal cavity" loading="lazy"></button><figcaption><span>Fig. 03 — C.S. nasal cavity</span><span>Tap image to enlarge ↗</span></figcaption></figure></article>
+<article class="plate" id="nostril"><div class="plate-head"><span class="num">04 /</span><h2>Cartilages of the nostril</h2><span class="tag">Horse · Nasal region</span></div><figure><button type="button" data-full="images/plate4.jpg" aria-label="Enlarge nostril cartilage plate"><img src="images/plate4.jpg" alt="Labeled anatomical drawing of the cartilages and bones of the horse nostril" loading="lazy"></button><figcaption><span>Fig. 04 — Nasal and alar cartilages</span><span>Tap image to enlarge ↗</span></figcaption></figure></article>
+<p class="endnote">For the love of learning, and all the little things worth noticing.</p>
+</div></div>
+</main>
+<footer class="wrap"><span>Made with care · Anatomy field notes</span><span>Yahya's personal observatory · 2026</span></footer>
+<dialog id="viewer" aria-label="Image viewer"><button type="button" id="close">Close ✕</button><img id="large" alt=""></dialog>
+<script>
+const viewer=document.getElementById('viewer'),large=document.getElementById('large');
+document.querySelectorAll('[data-full]').forEach(b=>b.addEventListener('click',()=>{large.src=b.dataset.full;large.alt=b.querySelector('img').alt;viewer.showModal()}));
+document.getElementById('close').addEventListener('click',()=>viewer.close());
+viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
+</script>
+</body></html>
