@@ -1,0 +1,7 @@
+Upload the four supplied anatomy photographs into this folder using these exact filenames:
+- plate1.jpg
+- plate2.jpg
+- plate3.jpg
+- plate4.jpg
+
+The anatomy page references these paths.
