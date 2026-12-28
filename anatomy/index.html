@@ -33,7 +33,7 @@ dialog{border:0;padding:0;background:#171915;max-width:min(96vw,1500px);max-heig
 /* Click-to-reveal anatomy labels */
 .plate-image{position:relative;width:100%;line-height:0;overflow:hidden;background:#ddd}
 .plate-image>img{display:block;width:100%;height:auto;max-height:none;filter:grayscale(1)}
-.label-mask{position:absolute;display:flex;align-items:center;justify-content:center;padding:2px 5px;border:1px solid #9a927f;border-radius:3px;background:#eee9dd;color:#354a35;font:600 clamp(8px,1.05vw,13px)/1.15 ui-monospace,monospace;text-align:center;line-height:1.15;cursor:pointer;box-shadow:0 1px 4px #0002;white-space:normal}
+.label-mask{position:absolute;z-index:2;display:flex;align-items:center;justify-content:center;padding:3px 7px;border:1px solid #8c8575;border-radius:3px;background:#e8e1d3;color:#354a35;font:600 clamp(8px,1.05vw,13px)/1.15 ui-monospace,monospace;text-align:center;line-height:1.15;cursor:pointer;box-shadow:0 1px 5px #0003;white-space:normal;overflow-wrap:anywhere;transform:scale(1.16);transform-origin:center;}
 .label-mask:after{content:"?";font-size:clamp(9px,1.2vw,14px);opacity:.75}
 .label-mask.revealed{background:#e3eadc;border-color:#71866b;color:#263b29}
 .label-mask.revealed:after{content:""}
@@ -64,6 +64,6 @@ const viewer=document.getElementById('viewer'),large=document.getElementById('la
 document.querySelectorAll('[data-full]').forEach(b=>b.addEventListener('click',()=>{large.src=b.dataset.full;large.alt='Original labelled anatomy plate';viewer.showModal()}));
 document.getElementById('close').addEventListener('click',()=>viewer.close());
 viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
-document.querySelectorAll('.label-mask').forEach(b=>b.addEventListener('click',()=>{b.textContent=b.dataset.label;b.classList.add('revealed');b.setAttribute('aria-label',b.dataset.label+' — revealed');b.setAttribute('aria-pressed','true')}));
+document.querySelectorAll('.label-mask').forEach(b=>{b.textContent='';b.setAttribute('aria-pressed','false');b.setAttribute('aria-label','Reveal '+b.dataset.label);b.addEventListener('click',()=>{const revealed=b.classList.toggle('revealed');b.textContent=revealed?b.dataset.label:'';b.setAttribute('aria-pressed',String(revealed));b.setAttribute('aria-label',(revealed?'Hide ':'Reveal ')+b.dataset.label)})});
 </script>
 </body></html>
